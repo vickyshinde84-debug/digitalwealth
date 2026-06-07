@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Wealth — 90-Day Social Media & Digital Growth Proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#f0f4f0;color:#0f2318;font-family:'Inter',sans-serif;font-size:14px;line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}
+
+:root{
+  --bg:#f0f4f0;--bg2:#e8eee8;--bg3:#f5f8f5;--white:#ffffff;
+  --teal:#0E3D2F;--teal-lt:#1a5c42;--teal-pal:#d4e4dd;
+  --green:#3DBE4A;--green-lt:#5ed469;--green-dk:#2a9934;
+  --green-bg:#e8f7ea;--green-pal:#b8e8bc;
+  --blue:#1A6DC8;--blue-lt:#4A9AE8;--blue-pal:#bee0f8;--blue-bg:#e8f2fd;
+  --border:#d0ddd4;--border2:#e2ece4;
+  --muted:#4a6555;--muted2:#7a9885;
+  --font-h:'Montserrat',sans-serif;--font-b:'Inter',sans-serif;
+  --max:min(80%,1280px);--pad:clamp(20px,5vw,72px);
+}
+
+/* NAV */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:300;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 var(--pad);height:62px;
+  background:rgba(255,255,255,0.97);
+  border-bottom:3px solid var(--green);
+  box-shadow:0 2px 20px rgba(14,61,47,.08);
+}
+.nav-logo img{
+  height:42px;width:auto;
+  filter:drop-shadow(0 1px 6px rgba(61,190,74,.2));
+}
+.nav-links{display:flex;gap:22px;list-style:none;align-items:center}
+.nav-links a{
+  font-family:var(--font-b);font-size:9px;letter-spacing:.06em;
+  text-transform:uppercase;color:var(--muted);cursor:pointer;
+  padding:4px 0;border-bottom:2px solid transparent;transition:all .2s;font-weight:500;
+}
+.nav-links a:hover{color:var(--teal);border-bottom-color:var(--green)}
+@media(max-width:900px){.nav-links{display:none}}
+
+/* HERO */
+.hero{
+  min-height:100vh;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  padding:100px var(--pad) 72px;text-align:center;
+  background:var(--teal);position:relative;overflow:hidden;
+}
+.hero::before{
+  content:'';position:absolute;right:-50px;top:-50px;
+  width:0;height:0;
+  border-left:280px solid transparent;
+  border-bottom:280px solid transparent;
+  border-right:280px solid var(--green);opacity:.85;
+}
+.hero::after{
+  content:'';position:absolute;right:60px;bottom:-30px;
+  width:0;height:0;
+  border-left:220px solid transparent;
+  border-top:220px solid transparent;
+  border-right:220px solid var(--green-dk);opacity:.55;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:var(--font-b);font-size:9px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--green-lt);border:1.5px solid rgba(61,190,74,.35);
+  padding:7px 22px;border-radius:100px;margin-bottom:24px;
+  position:relative;z-index:1;
+}
+.hero-badge::before{content:"●";font-size:8px}
+.hero-eyebrow{
+  font-family:var(--font-b);font-size:10px;letter-spacing:.12em;text-transform:uppercase;
+  color:rgba(255,255,255,.45);margin-bottom:14px;position:relative;z-index:1;
+}
+.hero-h1{
+  font-family:var(--font-h);
+  font-size:clamp(48px,7.5vw,100px);
+  font-weight:800;line-height:1.0;letter-spacing:-.025em;
+  color:#fff;margin-bottom:4px;position:relative;z-index:1;
+}
+.hero-h1 .g{color:var(--green)}
+.hero-sub{
+  font-family:var(--font-b);font-size:clamp(13px,1.5vw,16px);
+  font-weight:300;color:rgba(255,255,255,.6);
+  max-width:520px;margin:18px auto 44px;line-height:1.7;position:relative;z-index:1;
+}
+.social-row{
+  display:flex;align-items:center;justify-content:center;
+  gap:12px;margin-bottom:32px;flex-wrap:wrap;position:relative;z-index:1;
+}
+.soc-ic{
+  width:40px;height:40px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  border:1.5px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);transition:all .2s;
+}
+.soc-ic:hover{background:var(--green);border-color:var(--green)}
+.soc-ic svg{width:17px;height:17px;color:#fff}
+.soc-ic.yt svg{color:#ff5555}
+.soc-ic.li svg{color:#88bbee}
+.hero-stats{
+  display:flex;border:1.5px solid rgba(255,255,255,.15);
+  background:rgba(255,255,255,.07);flex-wrap:wrap;justify-content:center;
+  position:relative;z-index:1;
+}
+.stat{padding:20px 30px;text-align:center;border-right:1px solid rgba(255,255,255,.12);min-width:120px}
+.stat:last-child{border-right:none}
+.stat-n{font-family:var(--font-h);font-size:28px;font-weight:800;display:block;line-height:1;letter-spacing:-.02em}
+.stat-n.g{color:var(--green)}
+.stat-n.b{color:var(--blue-pal)}
+.stat-l{font-family:var(--font-b);font-size:7.5px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-top:5px;display:block}
+.scroll-hint{margin-top:36px;font-family:var(--font-b);font-size:8.5px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.3);display:flex;flex-direction:column;align-items:center;gap:8px;position:relative;z-index:1}
+.scroll-hint::after{content:'';width:1px;height:38px;background:linear-gradient(rgba(61,190,74,.65),transparent)}
+
+/* SECTIONS */
+.section{max-width:var(--max);margin:0 auto;padding:80px var(--pad)}
+.sw{background:var(--white)}
+.swa{background:var(--bg3)}
+.swg{background:var(--green-bg)}
+hr.div{border:none;border-top:1px solid var(--border2)}
+.sec-label{font-family:var(--font-b);font-size:8.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--green-dk);display:block;margin-bottom:12px;font-weight:600}
+.sec-h2{font-family:var(--font-h);font-size:clamp(28px,3.8vw,46px);font-weight:800;color:var(--teal);line-height:1.08;margin-bottom:10px;letter-spacing:-.025em}
+.sec-h2 .g{color:var(--green-dk)}
+.sec-h2 .b{color:var(--blue)}
+.sec-h2 em{font-style:italic;color:var(--green-dk);font-weight:700}
+.sec-h2 .bem{font-style:italic;color:var(--blue);font-weight:700}
+.sec-rule{width:32px;height:3px;background:var(--green);border-radius:2px;margin:12px 0 22px}
+.sec-rule.b{background:var(--blue)}
+.sec-body{font-family:var(--font-b);font-size:13px;line-height:1.75;color:var(--muted);max-width:580px;margin-bottom:38px;font-weight:400}
+
+.fi{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
+.fi.vis{opacity:1;transform:none}
+
+/* METRICS STRIP */
+.metrics-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border)}
+.metric-card{padding:36px 30px;position:relative;overflow:hidden}
+.metric-card.wh{background:var(--bg3)}
+.metric-card.gn{background:var(--green)}
+.metric-card.tl{background:var(--teal)}
+.metric-big{font-family:var(--font-h);font-size:58px;font-weight:800;line-height:1;letter-spacing:-.03em;margin-bottom:8px;display:block}
+.metric-card.wh .metric-big{color:var(--teal)}
+.metric-card.gn .metric-big,.metric-card.tl .metric-big{color:#fff}
+.metric-label{font-family:var(--font-b);font-size:13px;line-height:1.5}
+.metric-card.wh .metric-label{color:var(--muted)}
+.metric-card.gn .metric-label{color:rgba(255,255,255,.82)}
+.metric-card.tl .metric-label{color:rgba(255,255,255,.65)}
+
+/* PILLARS */
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border)}
+.pillar{padding:28px 22px;transition:all .2s}
+.pillar.tl{background:var(--teal)}.pillar.gn{background:var(--green)}.pillar.bl{background:var(--blue)}.pillar.wh{background:linear-gradient(135deg,#e8f4ea 0%,#dff0e3 100%)}
+.pillar:hover{filter:brightness(1.06)}
+.p-ico{font-size:24px;margin-bottom:14px}
+.p-t{font-family:var(--font-h);font-size:22px;font-weight:700;margin-bottom:9px;line-height:1.2}
+.pillar.tl .p-t,.pillar.gn .p-t,.pillar.bl .p-t{color:#fff}
+.pillar.wh .p-t{color:var(--teal)}
+.p-b{font-family:var(--font-b);font-size:11.5px;line-height:1.65}
+.pillar.tl .p-b,.pillar.bl .p-b{color:rgba(255,255,255,.65)}
+.pillar.gn .p-b{color:rgba(255,255,255,.82)}
+.pillar.wh .p-b{color:var(--muted)}
+
+/* PLATFORM 3-COL */
+.plat3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.plat-col{background:var(--white);border:1.5px solid var(--border);padding:30px 24px;border-top:5px solid var(--green)}
+.plat-col.b-top{border-top-color:var(--blue)}
+.plat-col.t-top{border-top-color:var(--teal)}
+.plat-ico-row{display:flex;align-items:center;gap:8px;margin-bottom:14px}
+.plat-soc{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--bg2);border:1px solid var(--border)}
+.plat-soc svg{width:14px;height:14px}
+.plat-soc.ig svg{color:#E1306C}.plat-soc.fb svg{color:#1877F2}.plat-soc.x svg{color:var(--teal)}.plat-soc.yt svg{color:#FF0000}.plat-soc.li svg{color:#0A66C2}
+.plat-n{font-family:var(--font-h);font-size:32px;font-weight:800;color:var(--teal);line-height:1;margin-bottom:5px;letter-spacing:-.02em}
+.plat-n .g{color:var(--green-dk)}.plat-n .b{color:var(--blue)}
+.plat-sub{font-family:var(--font-b);font-size:8px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted2);margin-bottom:12px;font-weight:500}
+.plat-desc{font-family:var(--font-b);font-size:11.5px;color:var(--muted);line-height:1.65;margin-bottom:14px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-family:var(--font-b);font-size:7.5px;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:100px;font-weight:500}
+.tag.g{color:var(--green-dk);border:1.5px solid var(--green-pal);background:var(--green-bg)}
+.tag.b{color:var(--blue);border:1.5px solid var(--blue-pal);background:var(--blue-bg)}
+.tag.t{color:var(--teal);border:1.5px solid var(--teal-pal);background:rgba(14,61,47,.05)}
+.tag.n{color:var(--muted);border:1.5px solid var(--border)}
+
+/* CONTENT CALENDAR */
+.cal-tabs{display:flex;gap:3px;margin-bottom:18px;flex-wrap:wrap}
+.cal-tab{font-family:var(--font-b);font-size:8px;letter-spacing:.08em;text-transform:uppercase;padding:6px 13px;border:1.5px solid var(--border);color:var(--muted);cursor:pointer;transition:all .2s;border-radius:3px;background:var(--white);font-weight:500}
+.cal-tab.active,.cal-tab:hover{background:var(--teal);border-color:var(--teal);color:#fff}
+
+/* 5-column grid for 15 posts */
+.cal-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--border)}
+.cal-card{
+  padding:18px 15px;display:flex;flex-direction:column;gap:6px;
+  border-top:4px solid transparent;
+}
+.cal-card[data-type="reel"]{background:#fff9e8;border-top-color:#f59e0b}
+.cal-card[data-type="carousel"]{background:#eff6ff;border-top-color:var(--blue)}
+.cal-card[data-type="static"]{background:#f0fdf4;border-top-color:var(--green-dk)}
+.cal-card[data-type="special"]{background:#faf5ff;border-top-color:#7c3aed}
+.cal-card[data-type="linkedin"]{background:#e8f2fd;border-top-color:#0A66C2}
+.cal-week{font-family:var(--font-b);font-size:7.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted2);font-weight:600}
+.cal-type-label{font-family:var(--font-b);font-size:8px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+.cal-card[data-type="reel"] .cal-type-label{color:#b45309}
+.cal-card[data-type="carousel"] .cal-type-label{color:var(--blue)}
+.cal-card[data-type="static"] .cal-type-label{color:var(--green-dk)}
+.cal-card[data-type="special"] .cal-type-label{color:#6d28d9}
+.cal-card[data-type="linkedin"] .cal-type-label{color:#0A66C2}
+.cal-title{font-family:var(--font-h);font-size:12px;font-weight:600;color:var(--teal);line-height:1.35}
+.cal-plat{display:flex;gap:5px;margin-top:4px;align-items:center;flex-wrap:wrap}
+.cpi{width:16px;height:16px;display:flex;align-items:center;opacity:.75}
+.cpi svg{width:14px;height:14px}
+.cpi.ig svg{color:#E1306C}.cpi.fb svg{color:#1877F2}
+.cpi.x svg{color:var(--teal)}.cpi.yt svg{color:#FF0000}.cpi.li svg{color:#0A66C2}
+
+/* SAMPLE POSTS */
+.samples{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}
+.sample-card{background:var(--white);border:1.5px solid var(--border);overflow:hidden}
+.s-lbl{display:flex;align-items:center;justify-content:space-between;padding:7px 12px;border-bottom:1px solid var(--border2);font-family:var(--font-b);font-size:7.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.s-mock{aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:22px;position:relative;overflow:hidden}
+.mbg1{background:var(--teal)}.mbg2{background:linear-gradient(135deg,var(--teal) 0%,#1a5c42 100%)}.mbg3{background:var(--teal)}
+.m-tag{position:absolute;top:9px;left:9px;font-family:var(--font-b);font-size:7px;letter-spacing:.08em;text-transform:uppercase;background:var(--green);color:#fff;padding:2px 7px;border-radius:2px;font-weight:600}
+.m-plat{position:absolute;top:9px;right:9px;font-family:var(--font-b);font-size:7.5px;color:rgba(255,255,255,.4)}
+.m-hl{font-family:var(--font-h);font-size:18px;font-weight:800;color:#fff;text-align:center;line-height:1.1;z-index:1;letter-spacing:-.02em}
+.m-logo{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--green));display:flex;align-items:center;justify-content:center;font-family:var(--font-h);font-size:14px;font-weight:800;color:#fff;z-index:1}
+.m-chart{width:100%;height:52px;z-index:1}
+.m-bars{display:flex;align-items:flex-end;gap:6px;height:100%}
+.mb-g{flex:1;background:var(--green);border-radius:2px 2px 0 0;opacity:.88}
+.mb-b{flex:1;background:var(--blue-lt);border-radius:2px 2px 0 0;opacity:.88}
+.m-reel{aspect-ratio:9/16;min-height:200px}
+.m-prog{flex:1;max-width:80px;height:2px;background:rgba(255,255,255,.18);border-radius:2px}
+.m-prog-fill{height:100%;width:35%;background:var(--green);border-radius:2px}
+.s-cap{padding:12px 13px;font-family:var(--font-b);font-size:10.5px;color:var(--muted);line-height:1.6;font-style:italic}
+.s-meta{padding:0 14px 12px;display:flex;gap:6px;flex-wrap:wrap}
+
+/* COMPETITOR */
+.comp-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border)}
+.comp-card{background:var(--white);padding:22px 20px;border-top:4px solid var(--teal-pal)}
+.comp-name{font-family:var(--font-b);font-size:7.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted2);margin-bottom:4px;font-weight:600}
+.comp-title{font-family:var(--font-h);font-size:22px;font-weight:700;color:var(--teal);margin-bottom:10px}
+.comp-lbl{font-family:var(--font-b);font-size:7px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:4px;margin-top:9px;font-weight:700}
+.comp-text{font-family:var(--font-b);font-size:11px;color:var(--muted);line-height:1.6}
+.comp-ctas{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.comp-cta{font-family:var(--font-b);font-size:8px;padding:3px 8px;border-radius:3px;border:1.5px solid var(--border);color:var(--teal);background:var(--bg2);font-weight:500}
+.comp-weak{font-family:var(--font-b);font-size:10px;color:#b33;margin-top:9px;font-style:italic;line-height:1.4;padding:7px 10px;background:#fff5f5;border-left:3px solid #e88;border-radius:0 3px 3px 0}
+.standout-box{background:var(--teal);padding:30px 28px;margin-top:2px}
+.standout-hl{font-family:var(--font-h);font-size:19px;font-weight:700;color:#fff;margin-bottom:18px;letter-spacing:-.01em}
+.standout-hl .g{color:var(--green)}
+.s2col{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.sc-lbl{font-family:var(--font-b);font-size:7.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:9px;font-weight:700}
+.s-list{list-style:none;display:flex;flex-direction:column;gap:8px}
+.s-list li{font-family:var(--font-b);font-size:11.5px;color:rgba(255,255,255,.72);padding-left:16px;position:relative;line-height:1.55}
+.s-list li::before{content:"▸";position:absolute;left:0;color:var(--green);font-size:14px;top:3px}
+.s-list li strong{color:#fff;font-weight:600}
+.s-txt{font-family:var(--font-b);font-size:11.5px;color:rgba(255,255,255,.65);line-height:1.72}
+.s-txt strong{color:#fff;font-weight:600}
+.s-txt .g{color:var(--green)}
+
+/* SEO */
+.seo2{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border)}
+.seo-card{background:var(--white);padding:26px 24px}
+.seo-card.full{grid-column:1/-1;background:var(--teal-pal)}
+.seo-lbl{font-family:var(--font-b);font-size:7.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:9px;font-weight:700}
+.kw-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.seo-quote{background:var(--teal);color:#fff;padding:16px 18px;margin-top:14px;font-family:var(--font-h);font-size:22px;font-weight:700;font-style:italic;line-height:1.45;letter-spacing:-.01em}
+.seo-s-list{list-style:none;display:flex;flex-direction:column;gap:8px}
+.seo-s-list li{font-family:var(--font-b);font-size:11.5px;color:var(--muted);padding-left:16px;position:relative;line-height:1.55}
+.seo-s-list li::before{content:"▸";position:absolute;left:0;font-size:14px;top:3px}
+.seo-s-list li.g-arr::before{color:var(--green-dk)}
+.seo-s-list li.b-arr::before{color:var(--blue)}
+.seo-s-list li.t-arr::before{color:var(--teal)}
+
+/* CONTENT SERIES */
+.series-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border)}
+.sc{background:var(--white);padding:26px 22px;border-top:4px solid var(--border)}
+.sc.rec{border-top-color:var(--green)}.sc.s2{border-top-color:var(--blue)}.sc.s3{border-top-color:var(--teal)}
+.sc-slbl{font-family:var(--font-b);font-size:7.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted2);margin-bottom:7px;font-weight:600}
+.sc-slbl.rec{color:var(--green-dk);font-weight:700}
+.sc-title{font-family:var(--font-h);font-size:24px;font-weight:700;color:var(--teal);margin-bottom:3px}
+.sc-div{width:22px;height:3px;border-radius:2px;margin:10px 0}
+.sc-div.g{background:var(--green)}.sc-div.b{background:var(--blue)}.sc-div.t{background:var(--teal)}
+.sc-text{font-family:var(--font-b);font-size:11.5px;color:var(--muted);line-height:1.65;margin-bottom:9px}
+.sc-tags{display:flex;flex-wrap:wrap;gap:5px}
+.sc-tag{font-family:var(--font-b);font-size:7.5px;padding:2px 8px;border-radius:3px;border:1px solid var(--border);color:var(--muted);background:var(--bg3)}
+.rec-box{background:var(--green);padding:20px 24px;margin-top:2px}
+.rec-text{font-family:var(--font-b);font-size:12px;color:#fff;line-height:1.65}
+.rec-text strong{font-weight:700;text-decoration:underline;text-decoration-color:rgba(255,255,255,.4)}
+
+/* FULL PLAN */
+.plan-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);margin:26px 0 0}
+.plan-tab{background:var(--white);padding:18px 22px;cursor:pointer;transition:all .2s;border-top:3px solid transparent}
+.plan-tab:hover{background:var(--bg2)}
+.plan-tab.active{background:var(--teal);border-top-color:var(--green)}
+.plan-tab.active .ptl,.plan-tab.active .ptt{color:rgba(255,255,255,.5)}
+.plan-tab.active .ptn{color:#fff}
+.ptl{font-family:var(--font-b);font-size:7.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted2);margin-bottom:4px;font-weight:600}
+.ptn{font-family:var(--font-h);font-size:22px;font-weight:700;color:var(--teal)}
+.ptt{font-family:var(--font-b);font-size:10.5px;color:var(--muted);margin-top:3px}
+.plan-detail{background:var(--white);border:1.5px solid var(--border);border-top:none;padding:28px 26px;display:none}
+.plan-detail.active{display:block}
+.plan-badge{font-family:var(--font-b);font-size:7.5px;letter-spacing:.12em;text-transform:uppercase;background:var(--green-bg);border:1.5px solid var(--green-pal);color:var(--green-dk);padding:4px 11px;border-radius:3px;display:inline-block;margin-bottom:12px;font-weight:700}
+.plan-hl{font-family:var(--font-h);font-size:26px;font-weight:800;color:var(--teal);letter-spacing:-.02em}
+.plan-hl .g{color:var(--green-dk)}
+.plan-body{font-family:var(--font-b);font-size:13px;color:var(--muted);line-height:1.72;border-left:3px solid var(--green);padding-left:16px;margin:12px 0 18px}
+.p2col{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.pc-lbl{font-family:var(--font-b);font-size:7.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted2);margin-bottom:9px;padding-bottom:7px;border-bottom:1px solid var(--border);font-weight:700}
+.post-list{display:flex;flex-direction:column;gap:8px}
+/* Post item backgrounds to distinguish */
+.post-item{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-radius:4px}
+.post-item.p-reel{background:#fff9e8;border-left:3px solid #f59e0b}
+.post-item.p-carousel{background:#eff6ff;border-left:3px solid var(--blue)}
+.post-item.p-static{background:#f0fdf4;border-left:3px solid var(--green-dk)}
+.post-item.p-motion{background:#faf5ff;border-left:3px solid #7c3aed}
+.post-item.p-ugc{background:#fff1f2;border-left:3px solid #e11d48}
+.post-item.p-li{background:#e8f2fd;border-left:3px solid #0A66C2}
+.post-item.p-verify{background:#f8faf8;border-left:3px solid var(--teal)}
+.post-badge{font-family:var(--font-b);font-size:7px;letter-spacing:.06em;text-transform:uppercase;background:var(--teal);color:#fff;padding:2px 7px;border-radius:3px;white-space:nowrap;flex-shrink:0;margin-top:2px;font-weight:700}
+.post-item.p-reel .post-badge{background:#b45309}
+.post-item.p-carousel .post-badge{background:var(--blue)}
+.post-item.p-static .post-badge{background:var(--green-dk)}
+.post-item.p-motion .post-badge{background:#6d28d9}
+.post-item.p-ugc .post-badge{background:#be123c}
+.post-item.p-li .post-badge{background:#0A66C2}
+.post-item.p-verify .post-badge{background:var(--teal)}
+.post-text{font-family:var(--font-b);font-size:11.5px;color:var(--muted);line-height:1.5}
+.kpis{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--teal);padding:14px 18px;margin-top:20px}
+.kpi-lbl{font-family:var(--font-b);font-size:7px;letter-spacing:.1em;text-transform:uppercase;color:var(--green-lt);font-weight:700}
+.kpi-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--green);margin-right:4px;vertical-align:middle}
+.kpi-item{font-family:var(--font-b);font-size:11px;color:rgba(255,255,255,.7)}
+
+/* BUDGET */
+.budget-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border)}
+.bc{background:var(--white);padding:30px 26px;border-top:5px solid var(--teal)}
+.bc.b{border-top-color:var(--blue)}
+.btype{font-family:var(--font-b);font-size:7.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:6px;font-weight:700}
+.bamt{font-family:var(--font-h);font-size:40px;font-weight:800;color:var(--teal);line-height:1;margin-bottom:4px;letter-spacing:-.02em}
+.bper{font-family:var(--font-b);font-size:8px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted2);margin-bottom:16px;padding-bottom:16px;border-bottom:1px solid var(--border);font-weight:500}
+.bdesc{font-family:var(--font-b);font-size:11.5px;color:var(--muted);line-height:1.65;margin-bottom:16px}
+.brows{display:flex;flex-direction:column}
+.brow{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--border2)}
+.brow:last-child{border-bottom:none}
+.brl{font-family:var(--font-b);font-size:11.5px;color:var(--muted)}
+.brp{font-family:var(--font-h);font-size:22px;font-weight:800;color:var(--green-dk)}
+.bsubs{display:flex;flex-direction:column;gap:5px;margin-top:12px}
+.bsub{display:flex;justify-content:space-between;font-family:var(--font-b);font-size:10.5px;color:var(--muted)}
+.bsub span:last-child{color:var(--teal);font-weight:600}
+.ebox{background:var(--green-bg);border:1.5px solid var(--green-pal);padding:14px 16px;margin-top:14px}
+.elbl{font-family:var(--font-b);font-size:7px;letter-spacing:.12em;text-transform:uppercase;color:var(--green-dk);margin-bottom:7px;font-weight:700}
+.estats{display:flex;gap:24px}
+.enum{font-family:var(--font-h);font-size:26px;font-weight:800;color:var(--teal);line-height:1;letter-spacing:-.02em}
+.edesc{font-family:var(--font-b);font-size:9px;color:var(--muted);margin-top:2px}
+.btotal{display:flex;justify-content:space-between;align-items:baseline;padding:22px 26px;background:var(--teal);flex-wrap:wrap;gap:16px}
+.btl{font-family:var(--font-b);font-size:8px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.45);font-weight:600}
+.btn{font-family:var(--font-h);font-size:32px;font-weight:800;color:#fff;letter-spacing:-.02em}
+.bnote{background:var(--bg2);border:1px solid var(--border);padding:16px 22px}
+.bnote-l{font-family:var(--font-b);font-size:7.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted2);margin-bottom:6px;font-weight:700}
+.bnote-t{font-family:var(--font-b);font-size:11.5px;color:var(--muted);line-height:1.65}
+
+/* DELIVERABLES */
+.del-wrap{display:grid;grid-template-columns:1fr 1fr;background:var(--border);gap:1px}
+.del-col{padding:30px 26px}
+.del-col.white-col{background:var(--white)}
+.del-col.teal-col{background:var(--teal)}
+.del-col-h{font-family:var(--font-h);font-size:24px;font-weight:700;margin-bottom:5px}
+.del-col.white-col .del-col-h{color:var(--teal)}
+.del-col.teal-col .del-col-h{color:#fff}
+.del-col-sub{font-family:var(--font-b);font-size:7.5px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:16px;padding-bottom:12px;font-weight:700}
+.del-col.white-col .del-col-sub{color:var(--muted2);border-bottom:1px solid var(--border)}
+.del-col.teal-col .del-col-sub{color:rgba(255,255,255,.4);border-bottom:1px solid rgba(255,255,255,.12)}
+.del-list{list-style:none;display:flex;flex-direction:column;gap:8px}
+.del-list li{font-family:var(--font-b);font-size:12px;padding-left:18px;position:relative;line-height:1.5}
+.del-list li::before{content:"✓";position:absolute;left:0;font-size:13px;font-weight:800}
+.del-col.white-col .del-list li{color:var(--muted)}
+.del-col.white-col .del-list li::before{color:var(--green-dk)}
+.del-col.teal-col .del-list li{color:rgba(255,255,255,.7)}
+.del-col.teal-col .del-list li::before{color:var(--green)}
+.del-list li strong{font-weight:700}
+.del-col.white-col .del-list li strong{color:var(--teal)}
+.del-col.teal-col .del-list li strong{color:#fff}
+.del-col.teal-col .del-list li.hl strong{color:var(--green)}
+
+/* CLOSING */
+.closing{text-align:center;padding:90px var(--pad) 70px;background:var(--teal);position:relative;overflow:hidden}
+.closing::before{content:'';position:absolute;left:-60px;bottom:-60px;width:0;height:0;border-right:280px solid transparent;border-top:280px solid rgba(61,190,74,.1)}
+.closing-q{font-family:var(--font-h);font-size:clamp(22px,3.5vw,40px);font-weight:800;color:#fff;line-height:1.3;max-width:660px;margin:0 auto;letter-spacing:-.025em;position:relative;z-index:1}
+.closing-q .g{color:var(--green)}
+.c-div{width:38px;height:3px;margin:26px auto;border-radius:2px;background:var(--green)}
+.c-agency{font-family:var(--font-h);font-size:11px;font-weight:700;letter-spacing:.04em;color:rgba(255,255,255,.55);margin-bottom:6px;position:relative;z-index:1}
+.c-agency strong{color:var(--green)}
+.c-contact{display:flex;gap:24px;justify-content:center;flex-wrap:wrap;font-family:var(--font-b);font-size:12px;color:rgba(255,255,255,.45);position:relative;z-index:1}
+.c-contact a{color:rgba(255,255,255,.75);transition:color .2s}
+.c-contact a:hover{color:var(--green)}
+.c-foot{font-family:var(--font-b);font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.22);margin-top:20px;position:relative;z-index:1}
+
+/* RESPONSIVE */
+@media(max-width:780px){
+  .pillars{grid-template-columns:1fr 1fr}
+  .plat3{grid-template-columns:1fr}
+  .cal-grid{grid-template-columns:repeat(3,1fr)}
+  .samples{grid-template-columns:1fr}
+  .comp-grid{grid-template-columns:1fr 1fr}
+  .s2col{grid-template-columns:1fr}
+  .series-grid{grid-template-columns:1fr}
+  .p2col{grid-template-columns:1fr}
+  .budget-grid{grid-template-columns:1fr}
+  .seo2{grid-template-columns:1fr}.seo-card.full{grid-column:1}
+  .del-wrap{grid-template-columns:1fr}
+  .hero-stats .stat{border-right:none;border-bottom:1px solid rgba(255,255,255,.12)}
+  .hero-stats .stat:last-child{border-bottom:none}
+  .btotal{flex-direction:column}
+  .metrics-strip{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+  .pillars{grid-template-columns:1fr}
+  .cal-grid{grid-template-columns:1fr 1fr}
+  .comp-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">
+    <img src="data:image/webp;base64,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" alt="Digital Wealth">
+  </div>
+  <ul class="nav-links">
+    <li><a onclick="smScroll('#strategy')">Strategy</a></li>
+    <li><a onclick="smScroll('#platforms')">Platforms</a></li>
+    <li><a onclick="smScroll('#calendar')">15 Posts</a></li>
+    <li><a onclick="smScroll('#samples')">Samples</a></li>
+    <li><a onclick="smScroll('#competitors')">Competitors</a></li>
+    <li><a onclick="smScroll('#google')">Google</a></li>
+    <li><a onclick="smScroll('#roadmap')">Full Plan</a></li>
+    <li><a onclick="smScroll('#budget')">Budget</a></li>
+    <li><a onclick="smScroll('#deliverables')">Deliverables</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero fi vis">
+  <span class="hero-badge">Digital Marketing Proposal · 2026</span>
+  <p class="hero-eyebrow">Confidential Strategy Brief · Digital Wealth · Powered by Infibulls Solutions LLP</p>
+  <h1 class="hero-h1">90 Days to<br><span class="g">Invested Growth</span></h1>
+  <p class="hero-sub">A Three-Month Social Architecture for India's Most Trusted Pre-IPO Investment Platform.</p>
+  <div class="social-row">
+    <div class="soc-ic" title="Instagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+    <div class="soc-ic" title="Facebook"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></div>
+    <div class="soc-ic" title="X / Twitter"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.745l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></div>
+    <div class="soc-ic yt" title="YouTube"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg></div>
+    <div class="soc-ic li" title="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat"><span class="stat-n g">13</span><span class="stat-l">Posts/Month<br>Instagram · Facebook</span></div>
+    <div class="stat"><span class="stat-n b">2</span><span class="stat-l">Posts/Month<br>LinkedIn</span></div>
+    <div class="stat"><span class="stat-n g">15</span><span class="stat-l">Total Posts<br>Per Month</span></div>
+    <div class="stat"><span class="stat-n b">∞</span><span class="stat-l">YouTube Shorts<br>Cross-Post</span></div>
+    <div class="stat"><span class="stat-n g">90</span><span class="stat-l">Days</span></div>
+  </div>
+  <div class="scroll-hint" style="margin-top:32px">Explore</div>
+</div>
+
+<hr class="div">
+
+<!-- METRICS STRIP -->
+<div style="max-width:var(--max);margin:0 auto">
+  <div class="metrics-strip">
+    <div class="metric-card wh fi"><span class="metric-big">+180%</span><div class="metric-label">Average Pre-IPO return vs +22% at IPO listing — the investor advantage is clear</div></div>
+    <div class="metric-card gn fi"><span class="metric-big">4</span><div class="metric-label">Direct competitors with zero video or Reels strategy — our opportunity to lead</div></div>
+    <div class="metric-card tl fi"><span class="metric-big">340%</span><div class="metric-label">Growth in Pre-IPO investor interest in India between 2022 and 2024</div></div>
+  </div>
+</div>
+
+<hr class="div">
+
+<!-- STRATEGIC INTENT -->
+<div class="sw" id="strategy">
+<div class="section fi">
+  <span class="sec-label">Strategic Intent</span>
+  <h2 class="sec-h2">What These <em>90 Days</em><br>Are Built to Do</h2>
+  <div class="sec-rule"></div>
+  <p class="sec-body">Digital Wealth launches as India's most trusted Pre-IPO investment brand — with its own unmistakable identity, visual language, and investor philosophy. Every post, every reel, every search result is an invitation to the right investor.</p>
+  <div class="pillars">
+    <div class="pillar tl fi"><div class="p-ico">📣</div><div class="p-t">Investor Brand Identity</div><div class="p-b">Position Digital Wealth as the authority voice in India's Pre-IPO space — not just a platform, a trusted wealth destination.</div></div>
+    <div class="pillar gn fi"><div class="p-ico">🎬</div><div class="p-t">Video-First Reach</div><div class="p-b">Reels, Shorts & motion graphics across Instagram, Facebook, X and YouTube — one production pipeline, maximum reach.</div></div>
+    <div class="pillar bl fi"><div class="p-ico">🤝</div><div class="p-t">Community & Engagement</div><div class="p-b">Build a premium, engaged community of HNIs and retail investors. Consistent interaction that builds trust over time.</div></div>
+    <div class="pillar wh fi"><div class="p-ico">🔍</div><div class="p-t">Google Dominance</div><div class="p-b">Paid PPC + On-Page + Off-Page SEO. Capture every high-intent investor searching for Pre-IPO opportunities before competitors do.</div></div>
+  </div>
+</div>
+</div>
+
+<hr class="div">
+
+<!-- PLATFORM CADENCE -->
+<div class="swa" id="platforms">
+<div class="section fi">
+  <span class="sec-label">Platform Architecture</span>
+  <h2 class="sec-h2">Posting <em>Cadence</em></h2>
+  <div class="sec-rule"></div>
+  <div class="plat3">
+    <div class="plat-col fi">
+      <div class="plat-ico-row">
+        <div class="plat-soc ig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+        <div class="plat-soc fb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></div>
+      </div>
+      <div class="plat-n"><span class="g">13</span><span style="font-size:15px;color:var(--muted2);font-weight:300"> / month each</span></div>
+      <div class="plat-sub">Instagram · Facebook</div>
+      <div class="plat-desc">13 posts per month on Instagram and 13 posts per month on Facebook — same content published simultaneously across both platforms. Every visual is art-directed to the Digital Wealth investor standard.</div>
+      <div class="tags"><span class="tag g">4 Reels</span><span class="tag g">5 Statics</span><span class="tag g">4 Carousels</span><span class="tag n">+ Stories 3–5/week</span></div>
+    </div>
+    <div class="plat-col b-top fi">
+      <div class="plat-ico-row">
+        <div class="plat-soc yt"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg></div>
+        <div class="plat-soc x"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.745l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></div>
+      </div>
+      <div class="plat-n"><span class="b">Auto</span></div>
+      <div class="plat-sub">YouTube Shorts &amp; X</div>
+      <div class="plat-desc">All Instagram Reels are cross-posted as YouTube Shorts at zero additional cost. Select posts also shared on X (Twitter) for maximum distribution from one production pipeline.</div>
+      <div class="tags"><span class="tag b">Cross-Post Reels</span><span class="tag t">Zero Extra Cost</span><span class="tag n">Max Reach</span></div>
+    </div>
+    <div class="plat-col t-top fi">
+      <div class="plat-ico-row">
+        <div class="plat-soc li"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></div>
+      </div>
+      <div class="plat-n"><span class="g">2</span><span style="font-size:15px;color:var(--muted2);font-weight:300"> / month</span></div>
+      <div class="plat-sub">LinkedIn</div>
+      <div class="plat-desc">2 thought leadership posts per month from Digital Wealth's company page. Purpose: attract CXO, HNI, and Director-level investors through professional network positioning and authority content.</div>
+      <div class="tags"><span class="tag t">Articles</span><span class="tag t">Insights</span><span class="tag b">Case Posts</span></div>
+    </div>
+  </div>
+</div>
+</div>
+
+<hr class="div">
+
+<!-- CONTENT CALENDAR — 15 POSTS -->
+<div class="sw" id="calendar">
+<div class="section fi">
+  <span class="sec-label">Content Calendar</span>
+  <h2 class="sec-h2">The <em>15 Posts</em> / Month</h2>
+  <div class="sec-rule"></div>
+  <p class="sec-body">13 posts per month on Instagram &amp; Facebook (4 Reels · 5 Statics · 4 Carousels) plus 2 LinkedIn thought leadership posts per month. Reels also cross-posted as YouTube Shorts automatically.</p>
+
+  <!-- Legend -->
+  <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px;align-items:center">
+    <span style="font-family:var(--font-b);font-size:8.5px;color:var(--muted2);font-weight:600;margin-right:4px">LEGEND:</span>
+    <span class="tag" style="background:#fff9e8;border:1.5px solid #f59e0b;color:#b45309">▶ Reel / Video</span>
+    <span class="tag" style="background:#eff6ff;border:1.5px solid var(--blue);color:var(--blue)">⊞ Carousel</span>
+    <span class="tag" style="background:#f0fdf4;border:1.5px solid var(--green-dk);color:var(--green-dk)">⊡ Static Post</span>
+    <span class="tag" style="background:#faf5ff;border:1.5px solid #7c3aed;color:#6d28d9">◈ Motion Graphic</span>
+    <span class="tag" style="background:#e8f2fd;border:1.5px solid #0A66C2;color:#0A66C2">in LinkedIn</span>
+  </div>
+
+  <div class="cal-tabs">
+    <div class="cal-tab active" onclick="switchCal('all',this)">All 15</div>
+    <div class="cal-tab" onclick="switchCal('reel',this)">Reels (4)</div>
+    <div class="cal-tab" onclick="switchCal('carousel',this)">Carousels (4)</div>
+    <div class="cal-tab" onclick="switchCal('static',this)">Static (5)</div>
+    
+    <div class="cal-tab" onclick="switchCal('linkedin',this)">LinkedIn (2)</div>
+  </div>
+  <div class="cal-grid" id="calGrid">
+    <!-- Post 1 -->
+    <div class="cal-card" data-type="static">
+      <div class="cal-week">Week 1 · Post 01</div>
+      <div class="cal-type-label">⊡ Static Post</div>
+      <div class="cal-title">Digital Wealth — Why Pre-IPO Is the Smartest Wealth Move in 2026</div>
+      <div class="cal-plat"><div class="cpi ig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div><div class="cpi fb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></div></div>
+    </div>
+    <!-- Post 2 -->
+    <div class="cal-card" data-type="reel">
+      <div class="cal-week">Week 1 · Post 02</div>
+      <div class="cal-type-label">▶ Reel / Video</div>
+      <div class="cal-title">Pre-IPO Explained in 60 Seconds — What Every New Investor Must Know</div>
+      <div class="cal-plat"><div class="cpi ig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div><div class="cpi fb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></div><div class="cpi yt"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg></div></div>
+    </div>
+    <!-- Post 3 -->
+    <div class="cal-card" data-type="reel">
+      <div class="cal-week">Week 1 · Post 03</div>
+      <div class="cal-type-label">▶ Reel / Video</div>
+      <div class="cal-title">Company Spotlight — 3 Pre-IPO Stocks on Digital Wealth to Watch This Quarter</div>
+      <div class="cal-plat"><div class="cpi ig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div><div class="cpi fb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></div><div class="cpi yt"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg></div></div>
+    </div>
+    <!-- Post 4 -->
+    <div class="cal-card" data-type="carousel">
+      <div class="cal-week">Week 2 · Post 04</div>
+      <div class="cal-type-label">⊞ Carousel</div>
+      <div class="cal-title">5 Signs a Pre-IPO Company Is Worth Investing In — Swipe to Learn</div>
+      <div class="cal-plat"><div class="cpi ig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div><div class="cpi fb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></div></div>
+    </div>
+    <!-- Post 5 -->
+    <div class="cal-card" data-type="static">
+      <div class="cal-week">Week 2 · Post 05</div>
+      <div class="cal-type-label">⊡ Static Post</div>
+      <div class="cal-title">SEBI 2024 Update — What Changed for Pre-IPO Investors (Full Breakdown)</div>
+      <div class="cal-plat"><div class="cpi ig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div><div class="cpi fb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></div></div>
+    </div>
+    <!-- Post 6 -->
+    <div class="cal-card" data-type="reel">
+      <div class="cal-week">Week 2 · Post 06</div>
+      <div class="cal-type-label">▶ Reel / Motion Graphic</div>
+      <div class="cal-title">Animated: Pre-IPO vs IPO — Risk, Return &amp; Timeline Data Visualised</div>
+      <div class="cal-plat"><div class="cpi ig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div><div class="cpi fb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></div><div class="cpi yt"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg></div></div>
+    </div>
+    <!-- Post 7 -->
+    <div class="cal-card" data-type="carousel">
+      <div class="cal-week">Week 3 · Post 07</div>
+      <div class="cal-type-label">⊞ Carousel</div>
+      <div class="cal-title">How Smart Money Builds Wealth Before the IPO — 7-Step Framework</div>
+      <div class="cal-plat"><div class="cpi ig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div><div class="cpi fb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></div></div>
+    </div>
+    <!-- Post 8 -->
+    <div class="cal-card" data-type="reel">
+      <div class="cal-week">Week 3 · Post 08</div>
+      <div class="cal-type-label">▶ Reel / Video (UGC-Style)</div>
+      <div class="cal-title">"I Invested Pre-IPO at ₹150 — It Listed at ₹420. Here's Exactly How."</div>
+      <div class="cal-plat"><div class="cpi ig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div><div class="cpi fb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></div><div class="cpi yt"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg></div></div>
+    </div>
+    <!-- Post 9 -->
+    <div class="cal-card" data-type="carousel">
+      <div class="cal-week">Week 3 · Post 09</div>
+      <div class="cal-type-label">⊞ Carousel</div>
+      <div class="cal-title">Company Deep Dive — Financials, Sector Thesis &amp; Why Digital Wealth Is Listing This</div>
+      <div class="cal-plat"><div class="cpi ig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div><div class="cpi fb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></div></div>
+    </div>
+    <!-- Post 10 -->
+    <div class="cal-card" data-type="static">
+      <div class="cal-week">Week 3 · Post 10</div>
+      <div class="cal-type-label">⊡ Static Post</div>
+      <div class="cal-title">Real-Time IPO Pipeline — Companies Lined Up for H2 2026 on Digital Wealth</div>
+      <div class="cal-plat"><div class="cpi ig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div><div class="cpi fb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></div></div>
+    </div>
+    <!-- Post 11 -->
+    <div class="cal-card" data-type="static">
+      <div class="cal-week">Week 4 · Post 11</div>
+      <div class="cal-type-label">⊡ Static Post</div>
+      <div class="cal-title">India's Top 5 Pre-IPO Sectors — Data Infographic with Key Stats for 2026</div>
+      <div class="cal-plat"><div class="cpi ig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div><div class="cpi fb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></div></div>
+    </div>
+    <!-- Post 12 -->
+    <div class="cal-card" data-type="carousel">
+      <div class="cal-week">Week 4 · Post 12</div>
+      <div class="cal-type-label">⊞ Carousel</div>
+      <div class="cal-title">6 Metrics to Evaluate Any Pre-IPO Company Before You Invest — Checklist</div>
+      <div class="cal-plat"><div class="cpi ig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div><div class="cpi fb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></div></div>
+    </div>
+    <!-- Post 13 -->
+    <div class="cal-card" data-type="static">
+      <div class="cal-week">Week 4 · Post 13</div>
+      <div class="cal-type-label">⊡ Static Post</div>
+      <div class="cal-title">Monthly Market Recap — Pre-IPO Performance Highlights &amp; What's Next</div>
+      <div class="cal-plat"><div class="cpi ig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div><div class="cpi fb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></div></div>
+    </div>
+    <!-- LinkedIn Post 1 -->
+    <div class="cal-card" data-type="linkedin">
+      <div class="cal-week">Week 2 · LinkedIn 01</div>
+      <div class="cal-type-label">in LinkedIn Article</div>
+      <div class="cal-title">Why Pre-IPO Investing Is India's Next Wealth Frontier for HNIs &amp; Smart Retail Investors</div>
+      <div class="cal-plat"><div class="cpi li"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></div></div>
+    </div>
+    <!-- LinkedIn Post 2 -->
+    <div class="cal-card" data-type="linkedin">
+      <div class="cal-week">Week 4 · LinkedIn 02</div>
+      <div class="cal-type-label">in LinkedIn Insight</div>
+      <div class="cal-title">Pre-IPO vs Mutual Funds vs Fixed Deposits — Which Builds Wealth Faster in 2026?</div>
+      <div class="cal-plat"><div class="cpi li"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></div></div>
+    </div>
+  </div>
+  <div style="background:var(--green-bg);border:1.5px solid var(--green-pal);border-top:none;padding:16px 20px;display:flex;gap:22px;align-items:center;flex-wrap:wrap">
+    <div style="font-family:var(--font-b);font-size:8px;letter-spacing:.12em;text-transform:uppercase;color:var(--green-dk);font-weight:700">Note on Reels →</div>
+    <div style="font-family:var(--font-b);font-size:12px;color:var(--muted)">All 4 Instagram Reels are simultaneously cross-posted to YouTube Shorts — extending reach at zero additional production cost.</div>
+  </div>
+</div>
+</div>
+
+<hr class="div">
+
+<!-- SAMPLE POSTS -->
+<div class="swa" id="samples">
+<div class="section fi">
+  <span class="sec-label">Custom Creative Samples</span>
+  <h2 class="sec-h2">3 Sample Posts for <em>Digital Wealth</em></h2>
+  <div class="sec-rule"></div>
+  <p class="sec-body">Three custom-designed sample posts created specifically for Digital Wealth. One static, one carousel, one motion reel — representing the visual language, tone and quality standard for every post across all platforms.</p>
+  <div class="samples">
+    <div class="sample-card fi">
+      <div class="s-lbl"><span>Sample 01 · Static Post</span><span>Instagram / Facebook</span></div>
+      <div class="s-mock mbg1">
+        <div class="m-tag">Pre-IPO Alert</div>
+        <div class="m-plat">@the_digitalwealth_official</div>
+        <div class="m-logo">DW</div>
+        <div style="font-family:var(--font-h);font-size:8.5px;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.45);z-index:1">Digital Wealth</div>
+        <div class="m-hl" style="font-size:22px">The Smart Money<br>Moved <span style="color:var(--green)">Before</span><br>the IPO</div>
+        <div class="m-chart"><div class="m-bars">
+          <div class="mb-g" style="height:25%"></div><div class="mb-b" style="height:36%"></div>
+          <div class="mb-g" style="height:52%"></div><div class="mb-b" style="height:64%"></div>
+          <div class="mb-g" style="height:82%"></div><div class="mb-b" style="height:100%"></div>
+        </div></div>
+      </div>
+      <div class="s-cap">"The IPO opens the door — but the real wealth was built before the listing. That's the Pre-IPO advantage. DM 'INVEST' to learn more."</div>
+      <div class="s-meta"><span class="tag t">Static</span><span class="tag n">IG</span><span class="tag n">FB</span></div>
+    </div>
+    <div class="sample-card fi">
+      <div class="s-lbl"><span>Sample 02 · Carousel</span><span>Slide 01 / 05</span></div>
+      <div class="s-mock mbg2">
+        <div class="m-tag">Company Spotlight</div>
+        <div class="m-plat">Pre-IPO · Unlisted</div>
+        <div style="text-align:center;z-index:1">
+          <div style="font-family:var(--font-h);font-size:8.5px;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:8px">Why We're Watching</div>
+          <div class="m-hl" style="font-size:22px">Swipe to See<br>the Numbers<br><span style="color:var(--green)">That Matter</span></div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;z-index:1">
+          <div style="background:rgba(26,109,200,.2);border:1px solid rgba(26,109,200,.4);padding:9px;text-align:center;border-radius:3px">
+            <div style="font-family:var(--font-h);font-size:22px;color:var(--blue-pal);font-weight:800">3.2x</div>
+            <div style="font-family:var(--font-b);font-size:8px;color:rgba(255,255,255,.5)">Revenue Growth</div>
+          </div>
+          <div style="background:rgba(61,190,74,.15);border:1px solid rgba(61,190,74,.4);padding:9px;text-align:center;border-radius:3px">
+            <div style="font-family:var(--font-h);font-size:22px;color:var(--green);font-weight:800">₹850Cr</div>
+            <div style="font-family:var(--font-b);font-size:8px;color:rgba(255,255,255,.5)">Valuation</div>
+          </div>
+        </div>
+        <div style="display:flex;gap:5px;z-index:1">
+          <div style="width:20px;height:3px;background:var(--green);border-radius:2px"></div>
+          <div style="width:7px;height:3px;background:rgba(255,255,255,.15);border-radius:2px"></div>
+          <div style="width:7px;height:3px;background:rgba(255,255,255,.15);border-radius:2px"></div>
+          <div style="width:7px;height:3px;background:rgba(255,255,255,.15);border-radius:2px"></div>
+        </div>
+      </div>
+      <div class="s-cap">"Before it goes public, you get access. Before the crowd, you're already invested. This is how wealth is created — through information, timing, and Digital Wealth."</div>
+      <div class="s-meta"><span class="tag b">Carousel</span><span class="tag n">IG</span><span class="tag n">FB</span></div>
+    </div>
+    <div class="sample-card fi">
+      <div class="s-lbl"><span>Sample 03 · Motion Reel</span><span>0:18 · YouTube Shorts</span></div>
+      <div class="s-mock mbg3 m-reel" style="position:relative">
+        <div class="m-tag">Motion Graphic</div>
+        <div class="m-plat" style="display:flex;gap:5px;align-items:center">
+          <div style="width:12px;height:12px;opacity:.6"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+          <div style="width:12px;height:12px;opacity:.6"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg></div>
+        </div>
+        <div style="text-align:center;z-index:1;width:100%">
+          <div style="font-family:var(--font-h);font-size:8.5px;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:8px">Pre-IPO vs IPO</div>
+          <div class="m-hl" style="font-size:21px;margin-bottom:13px">Which Makes You<br>More <span style="color:var(--green)">Money?</span></div>
+          <div style="display:flex;flex-direction:column;gap:7px;text-align:left;width:100%">
+            <div style="display:flex;justify-content:space-between;font-family:var(--font-b);font-size:9px;color:rgba(255,255,255,.55)"><span>Pre-IPO Return</span><span style="color:var(--green);font-weight:700">+180%</span></div>
+            <div style="height:5px;background:rgba(255,255,255,.1);border-radius:2px"><div style="height:100%;width:82%;background:var(--green);border-radius:2px"></div></div>
+            <div style="display:flex;justify-content:space-between;font-family:var(--font-b);font-size:9px;color:rgba(255,255,255,.55)"><span>IPO Listing Return</span><span style="color:var(--blue-pal);font-weight:700">+22%</span></div>
+            <div style="height:5px;background:rgba(255,255,255,.1);border-radius:2px"><div style="height:100%;width:22%;background:var(--blue-lt);border-radius:2px"></div></div>
+          </div>
+        </div>
+        <div style="position:absolute;bottom:13px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:7px">
+          <div class="m-prog"><div class="m-prog-fill"></div></div>
+          <div style="font-family:var(--font-b);font-size:8px;color:rgba(255,255,255,.35)">0:09</div>
+        </div>
+      </div>
+      <div class="s-cap">"Before the IPO boom, the real winners were already invested. Motion graphic series — educating investors one reel at a time."</div>
+      <div class="s-meta"><span class="tag g">Reel</span><span class="tag n">IG</span><span class="tag n">YT Shorts</span><span class="tag n">FB</span></div>
+    </div>
+  </div>
+</div>
+</div>
+
+<hr class="div">
+
+<!-- COMPETITORS -->
+<div class="sw" id="competitors">
+<div class="section fi">
+  <span class="sec-label">Competitive Intelligence</span>
+  <h2 class="sec-h2">Competitor Ad <span class="bem">Landscape</span></h2>
+  <div class="sec-rule b"></div>
+  <p class="sec-body">We analysed four direct competitors in India's Pre-IPO and unlisted shares market — Incredmoney, Precize, Planify, and Sharescart. Here is what they are doing, where they fall short, and how Digital Wealth stands above all of them.</p>
+  <div class="comp-grid">
+    <div class="comp-card fi"><div class="comp-name">Competitor 01</div><div class="comp-title">Incredmoney</div><div class="comp-lbl">Platform Type</div><div class="comp-text">SEBI-registered Pre-IPO & unlisted shares platform. Strong product depth, inconsistent social presence — sporadic posts, no narrative, no brand storytelling.</div><div class="comp-lbl">Social Strategy</div><div class="comp-text">Generic market update posts, no Reels strategy. LinkedIn exists but lacks engagement. Instagram mostly dormant.</div><div class="comp-lbl">Top CTAs</div><div class="comp-ctas"><span class="comp-cta">Invest Now</span><span class="comp-cta">Explore Products</span></div><div class="comp-weak">⚠ No video content, no emotional hook, weak community.</div></div>
+    <div class="comp-card fi"><div class="comp-name">Competitor 02</div><div class="comp-title">Precize</div><div class="comp-lbl">Platform Type</div><div class="comp-text">Specialises in unlisted shares and Pre-IPO deals. Clean UI. Social presence minimal — entirely product-focused, no investor education or brand authority content.</div><div class="comp-lbl">Social Strategy</div><div class="comp-text">Only product listings. No reels, no carousels with depth. Posts appear once every 2–3 weeks. Zero brand trust building.</div><div class="comp-lbl">Top CTAs</div><div class="comp-ctas"><span class="comp-cta">Buy Shares</span><span class="comp-cta">Get Price</span></div><div class="comp-weak">⚠ Zero content strategy. No engagement. No SEO presence.</div></div>
+    <div class="comp-card fi"><div class="comp-name">Competitor 03</div><div class="comp-title">Planify</div><div class="comp-lbl">Platform Type</div><div class="comp-text">One of India's most recognised unlisted share platforms. Active on social but content quality is low — stock image heavy, discount-led, no brand consistency.</div><div class="comp-lbl">Social Strategy</div><div class="comp-text">Frequent but generic posts on Instagram and Facebook. No Reels strategy. No motion graphics, no video storytelling. Competing purely on price.</div><div class="comp-lbl">Top CTAs</div><div class="comp-ctas"><span class="comp-cta">Buy Unlisted Shares</span><span class="comp-cta">Check Price</span></div><div class="comp-weak">⚠ High frequency, low quality. Price-only competition.</div></div>
+    <div class="comp-card fi"><div class="comp-name">Competitor 04</div><div class="comp-title">Sharescart</div><div class="comp-lbl">Platform Type</div><div class="comp-text">Online marketplace for Pre-IPO and unlisted share transactions. Active social media but completely product-listing driven — no educational content.</div><div class="comp-lbl">Social Strategy</div><div class="comp-text">Daily posts listing share prices. No Reels, no carousels with depth, no video production. High volume, zero engagement strategy.</div><div class="comp-lbl">Top CTAs</div><div class="comp-ctas"><span class="comp-cta">Trade Now</span><span class="comp-cta">WhatsApp Us</span></div><div class="comp-weak">⚠ Purely transactional. No trust signals. No brand identity.</div></div>
+  </div>
+  <div class="standout-box fi">
+    <div class="standout-hl">Digital Wealth competes on <span class="g">trust</span>, not price. On <span class="g">identity</span>, not listings.</div>
+    <div class="s2col" style="margin-top:18px">
+      <div>
+        <div class="sc-lbl">Our Recommended CTAs</div>
+        <ul class="s-list">
+          <li><strong>DM "INVEST"</strong> — Exclusive access language, not transactional booking</li>
+          <li><strong>Apply for Access</strong> — Scarcity positioning, invitation-only feel</li>
+          <li><strong>Request a Strategy Call</strong> — Positions DW as wealth partner, not broker</li>
+          <li><strong>Explore on WhatsApp</strong> — Low-friction personal conversation starter</li>
+        </ul>
+      </div>
+      <div>
+        <div class="sc-lbl">Why Digital Wealth Wins</div>
+        <div class="s-txt">All four competitors are selling share listings. Digital Wealth sells a <strong>wealth partnership</strong>. While Incredmoney, Precize, Planify, and Sharescart use price-driven content with zero storytelling, Digital Wealth will use cinematic brand visuals, investor education, and authority content. The investor won't compare Digital Wealth to a marketplace — they'll compare it to a <span class="g">wealth management firm.</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<hr class="div">
+
+<!-- GOOGLE -->
+<div class="swa" id="google">
+<div class="section fi">
+  <span class="sec-label">Google Services</span>
+  <h2 class="sec-h2">Paid Ads + <em>Organic SEO</em></h2>
+  <div class="sec-rule"></div>
+  <div class="seo2">
+    <div class="seo-card fi"><div class="seo-lbl">Google Paid Ads (PPC)</div><ul class="seo-s-list"><li class="g-arr">Search: "Pre-IPO investment India", "buy unlisted shares", "best Pre-IPO platform India"</li><li class="g-arr">Competitor keywords: "Incredmoney alternative", "Planify vs Digital Wealth"</li><li class="g-arr">Display retargeting for website visitors & lookalike HNI audiences</li><li class="g-arr">Monthly ROAS dashboard: impressions, clicks, CTR, cost-per-lead</li></ul></div>
+    <div class="seo-card fi"><div class="seo-lbl">SEO — On-Page Optimisation</div><ul class="seo-s-list"><li class="b-arr">Title tags, meta descriptions & H-structure for all service pages</li><li class="b-arr">Content optimisation for Pre-IPO and unlisted share keywords</li><li class="b-arr">Technical SEO: Core Web Vitals, site speed, mobile responsiveness</li><li class="b-arr">Outranking Planify and Sharescart on high-intent local search terms</li></ul></div>
+    <div class="seo-card full fi">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:26px">
+        <div><div class="seo-lbl">SEO — Off-Page Authority</div><ul class="seo-s-list"><li class="t-arr">High-DA backlinks from Moneycontrol, ET Markets, Inc42</li><li class="t-arr">Press releases & news syndication for brand mentions</li><li class="t-arr">Guest posts on investment and fintech platforms</li><li class="t-arr">Google Business Profile optimisation for local brand authority</li></ul></div>
+        <div>
+          <div class="seo-lbl">Keywords We Will Own</div>
+          <div class="kw-tags"><span class="tag g">Pre-IPO investment India</span><span class="tag b">Unlisted shares platform</span><span class="tag g">Best Pre-IPO stocks 2026</span><span class="tag t">Pre-IPO vs IPO returns India</span><span class="tag b">Buy unlisted shares India</span><span class="tag g">Incredmoney alternative</span></div>
+          <div class="seo-quote">"Page 1 of Google for every search query a Pre-IPO investor types — before Planify, before Sharescart, before anyone."</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<hr class="div">
+
+<!-- CONTENT SERIES -->
+<div class="swg">
+<div class="section fi">
+  <span class="sec-label">Viral Growth Strategy</span>
+  <h2 class="sec-h2">Signature <em>Content Series</em></h2>
+  <div class="sec-rule"></div>
+  <p class="sec-body">Beyond regular posts, we recommend building branded content series designed for organic virality — a recurring format that investors follow, share, and anticipate. Three concepts tailored for Digital Wealth.</p>
+  <div class="series-grid">
+    <div class="sc rec fi"><div class="sc-slbl rec">Series Concept 01 · Recommended</div><div class="sc-title">The Pre-IPO Files</div><div class="sc-div g"></div><div class="sc-text">A vertical drama series where each 30–60 second episode tells the real story behind a Pre-IPO investment decision. Cinematic mini-docs: an investor discovering a company before 3x, inside a SEBI filing, what happens at lock-in expiry. No competitor produces anything like this.</div><div class="sc-tags"><span class="sc-tag">Vertical Video</span><span class="sc-tag">High Viral Potential</span><span class="sc-tag">Emotional Hook</span></div></div>
+    <div class="sc s2 fi"><div class="sc-slbl">Series Concept 02</div><div class="sc-title">Wealth Diaries</div><div class="sc-div b"></div><div class="sc-text">Short UGC-style videos featuring real investors (anonymised) sharing one unexpected moment from their Digital Wealth investment experience. Raw, unscripted, 15–25 seconds. Builds the parasocial trust that Planify and Sharescart completely lack.</div><div class="sc-tags"><span class="sc-tag">UGC Style</span><span class="sc-tag">Fast Production</span><span class="sc-tag">High Shareable</span></div></div>
+    <div class="sc s3 fi"><div class="sc-slbl">Series Concept 03</div><div class="sc-title">One Stock, One Story</div><div class="sc-div t"></div><div class="sc-text">Each episode reveals one hidden insight about a Pre-IPO company on Digital Wealth. "This company's revenue grew 4x — but almost nobody noticed." Short, authoritative, visually stunning. Directly differentiates from Incredmoney and Precize's listing-only content.</div><div class="sc-tags"><span class="sc-tag">Evergreen</span><span class="sc-tag">High Save Rate</span><span class="sc-tag">Authority Building</span></div></div>
+  </div>
+  <div class="rec-box fi" style="margin-top:2px"><div class="rec-text">We recommend launching <strong>"The Pre-IPO Files"</strong> as the primary content series from Month 2. No competitor — Incredmoney, Precize, Planify, or Sharescart — produces vertical drama content. This format has the highest organic viral potential. Combined with "Wealth Diaries", this creates a two-track content engine that none of the competition can quickly replicate.</div></div>
+</div>
+</div>
+
+<hr class="div">
+
+<!-- FULL PLAN -->
+<div class="sw" id="roadmap">
+<div class="section fi">
+  <span class="sec-label">Month-by-Month Execution</span>
+  <h2 class="sec-h2">The <em>Full Plan</em></h2>
+  <div class="sec-rule"></div>
+
+  <!-- Post type legend for Full Plan -->
+  <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px;align-items:center">
+    <span style="font-family:var(--font-b);font-size:8.5px;color:var(--muted2);font-weight:700;margin-right:4px">POST TYPES:</span>
+    <span style="font-family:var(--font-b);font-size:7.5px;padding:3px 10px;border-radius:3px;background:#fff9e8;border:1.5px solid #f59e0b;color:#b45309;font-weight:600">▶ Reel</span>
+    <span style="font-family:var(--font-b);font-size:7.5px;padding:3px 10px;border-radius:3px;background:#eff6ff;border:1.5px solid var(--blue);color:var(--blue);font-weight:600">⊞ Carousel</span>
+    <span style="font-family:var(--font-b);font-size:7.5px;padding:3px 10px;border-radius:3px;background:#f0fdf4;border:1.5px solid var(--green-dk);color:var(--green-dk);font-weight:600">⊡ Static</span>
+    <span style="font-family:var(--font-b);font-size:7.5px;padding:3px 10px;border-radius:3px;background:#faf5ff;border:1.5px solid #7c3aed;color:#6d28d9;font-weight:600">◈ Motion</span>
+    <span style="font-family:var(--font-b);font-size:7.5px;padding:3px 10px;border-radius:3px;background:#fff1f2;border:1.5px solid #e11d48;color:#be123c;font-weight:600">◉ UGC-Style</span>
+    <span style="font-family:var(--font-b);font-size:7.5px;padding:3px 10px;border-radius:3px;background:#e8f2fd;border:1.5px solid #0A66C2;color:#0A66C2;font-weight:600">in LinkedIn</span>
+  </div>
+
+  <div class="plan-tabs">
+    <div class="plan-tab active" onclick="switchPlan(0,this)"><div class="ptl">Month 01</div><div class="ptn">Brand Launch</div><div class="ptt">Foundation & Desire Building</div></div>
+    <div class="plan-tab" onclick="switchPlan(1,this)"><div class="ptl">Month 02</div><div class="ptn">Authority</div><div class="ptt">Depth and Credibility</div></div>
+    <div class="plan-tab" onclick="switchPlan(2,this)"><div class="ptl">Month 03</div><div class="ptn">Conversion</div><div class="ptt">By Invitation Only</div></div>
+  </div>
+
+  <div class="plan-detail active" id="plan-0">
+    <div class="plan-badge">Month 01 · Days 1–30</div>
+    <div class="plan-hl">Brand Launch and <span class="g">Desire Building</span></div>
+    <div class="plan-body">Establish Digital Wealth's visual identity and voice across all platforms. Language is aspirational. Every piece of content creates desire for Pre-IPO wealth-building. Google Ads account goes live. On-page SEO implementation begins.</div>
+    <div class="p2col">
+      <div>
+        <div class="pc-lbl">Week 1–2 · Brand Foundation (8 posts)</div>
+        <div class="post-list">
+          <div class="post-item p-static"><span class="post-badge">Post 01</span><div class="post-text">⊡ Static: Brand manifesto — Who Digital Wealth is and why Pre-IPO matters now. IG + FB.</div></div>
+          <div class="post-item p-reel"><span class="post-badge">Post 02</span><div class="post-text">▶ Reel: "The Smart Money Moved Before the IPO" — cinematic hook. IG + FB + YT Shorts.</div></div>
+          <div class="post-item p-reel"><span class="post-badge">Post 03</span><div class="post-text">▶ Reel: 3 Pre-IPO companies listed on Digital Wealth — quick investor spotlight. IG + FB + YT.</div></div>
+          <div class="post-item p-carousel"><span class="post-badge">Post 04</span><div class="post-text">⊞ Carousel: "5 Things Every Pre-IPO Investor Must Know Before Investing" — IG + FB.</div></div>
+          <div class="post-item p-static"><span class="post-badge">Post 05</span><div class="post-text">⊡ Static: SEBI 2024 update — What it means for Pre-IPO investors. IG + FB.</div></div>
+          <div class="post-item p-motion"><span class="post-badge">Post 06</span><div class="post-text">◈ Motion Graphic: Pre-IPO vs IPO — Risk, Return, Timeline. Animated. IG + FB + YT.</div></div>
+          <div class="post-item p-carousel"><span class="post-badge">Post 07</span><div class="post-text">⊞ Carousel: Company Spotlight 01 — First featured Pre-IPO company deep dive. IG + FB.</div></div>
+          <div class="post-item p-li"><span class="post-badge">LinkedIn 01</span><div class="post-text">in LinkedIn: "Why Pre-IPO is India's next wealth frontier for HNIs." Thought leadership article.</div></div>
+        </div>
+      </div>
+      <div>
+        <div class="pc-lbl">Week 3–4 · Visibility Push (7 posts)</div>
+        <div class="post-list">
+          <div class="post-item p-static"><span class="post-badge">Post 08</span><div class="post-text">⊡ Static: IPO pipeline update — companies lined up for H2 2026 on Digital Wealth. IG + FB.</div></div>
+          <div class="post-item p-reel"><span class="post-badge">Post 09</span><div class="post-text">▶ Reel: Motion Graphic — India's Top 5 Pre-IPO Sectors to Watch in 2026. IG + FB + YT.</div></div>
+          <div class="post-item p-carousel"><span class="post-badge">Post 10</span><div class="post-text">⊞ Carousel: "How Smart Money Builds Wealth Before the IPO — 7-Step Framework." IG + FB.</div></div>
+          <div class="post-item p-ugc"><span class="post-badge">Post 11</span><div class="post-text">◉ UGC-Style Reel: "I invested Pre-IPO at ₹150 — It listed at ₹420. Here's how." IG + FB + YT.</div></div>
+          <div class="post-item p-carousel"><span class="post-badge">Post 12</span><div class="post-text">⊞ Carousel: "6 Metrics to Evaluate Any Pre-IPO Company Before You Invest." IG + FB.</div></div>
+          <div class="post-item p-static"><span class="post-badge">Post 13</span><div class="post-text">⊡ Static: Month-end market recap — Pre-IPO sector performance + what's next. IG + FB.</div></div>
+          <div class="post-item p-li"><span class="post-badge">LinkedIn 02</span><div class="post-text">in LinkedIn: "Pre-IPO vs Mutual Funds vs FDs — Which Builds Wealth Faster in 2026?" Insight post.</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="kpis">
+      <span><span class="kpi-dot"></span><span class="kpi-lbl">Month 01 KPIs:&nbsp;</span></span>
+      <span class="kpi-item">Total follower growth</span><span style="color:rgba(255,255,255,.2)">·</span>
+      <span class="kpi-item">Monthly reach and impressions</span><span style="color:rgba(255,255,255,.2)">·</span>
+      <span class="kpi-item">Engagement rate above 3%</span><span style="color:rgba(255,255,255,.2)">·</span>
+      <span class="kpi-item">Google Ads account live</span>
+    </div>
+  </div>
+
+  <div class="plan-detail" id="plan-1">
+    <div class="plan-badge">Month 02 · Days 31–60</div>
+    <div class="plan-hl">Authority and <span class="g">Deep Credibility</span></div>
+    <div class="plan-body">Month 2 transforms reach into trust. Every piece of content positions Digital Wealth as the knowledge centre for Pre-IPO investing in India. Language shifts from aspiration to expertise. Off-page SEO backlink building begins. "The Pre-IPO Files" content series launches.</div>
+    <div class="p2col">
+      <div>
+        <div class="pc-lbl">Week 5–6 · Authority Content (8 posts)</div>
+        <div class="post-list">
+          <div class="post-item p-reel"><span class="post-badge">Post 01</span><div class="post-text">▶ Reel: "The Pre-IPO Files" Series Premiere — Episode 1. Investor story. 45 seconds. IG + FB + YT.</div></div>
+          <div class="post-item p-carousel"><span class="post-badge">Post 02</span><div class="post-text">⊞ Carousel: Company Spotlight 02 — Sector deep dive with financial metrics. IG + FB.</div></div>
+          <div class="post-item p-static"><span class="post-badge">Post 03</span><div class="post-text">⊡ Static: Real-time IPO pipeline update — Q3 2026 lined up. IG + FB.</div></div>
+          <div class="post-item p-motion"><span class="post-badge">Post 04</span><div class="post-text">◈ Motion Graphic: Pre-IPO lock-in period explained — animated breakdown. IG + FB + YT.</div></div>
+          <div class="post-item p-carousel"><span class="post-badge">Post 05</span><div class="post-text">⊞ Carousel: "How to evaluate a Pre-IPO company — 6 metrics that matter." IG + FB.</div></div>
+          <div class="post-item p-reel"><span class="post-badge">Post 06</span><div class="post-text">▶ Reel: Wealth Diaries Episode 1 — Anonymised investor testimony. Raw, authentic. IG + FB + YT.</div></div>
+          <div class="post-item p-static"><span class="post-badge">Post 07</span><div class="post-text">⊡ Static: SEBI-backed data — Pre-IPO sector growth stats visualised. IG + FB.</div></div>
+          <div class="post-item p-li"><span class="post-badge">LinkedIn 01</span><div class="post-text">in LinkedIn: "Best Pre-IPO sectors by risk-adjusted return in 2026 — a data analysis."</div></div>
+        </div>
+      </div>
+      <div>
+        <div class="pc-lbl">Week 7–8 · Reach and Verify (7 posts)</div>
+        <div class="post-list">
+          <div class="post-item p-reel"><span class="post-badge">Post 08</span><div class="post-text">▶ Reel: Interactive Q&A — "Ask Digital Wealth Anything" — community engagement. IG + FB + YT.</div></div>
+          <div class="post-item p-carousel"><span class="post-badge">Post 09</span><div class="post-text">⊞ Carousel: Company Spotlight 03 — Founder profile + business model breakdown. IG + FB.</div></div>
+          <div class="post-item p-ugc"><span class="post-badge">Post 10</span><div class="post-text">◉ UGC-Style Reel: "The moment I realised Pre-IPO was different." Founder voice. IG + FB + YT.</div></div>
+          <div class="post-item p-static"><span class="post-badge">Post 11</span><div class="post-text">⊡ Static: "Why institutional investors access Pre-IPO before retail — and how you can too." IG + FB.</div></div>
+          <div class="post-item p-carousel"><span class="post-badge">Post 12</span><div class="post-text">⊞ Carousel: "Pre-IPO vs Mutual Funds — where does your money grow faster?" IG + FB.</div></div>
+          <div class="post-item p-static"><span class="post-badge">Post 13</span><div class="post-text">⊡ Static: Month 2 recap — top-performing posts and what the data says. IG + FB.</div></div>
+          <div class="post-item p-li"><span class="post-badge">LinkedIn 02</span><div class="post-text">in LinkedIn: "What Digital Wealth is building — India's Pre-IPO investor community update."</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="kpis">
+      <span><span class="kpi-dot"></span><span class="kpi-lbl">Month 02 KPIs:&nbsp;</span></span>
+      <span class="kpi-item">LinkedIn profile visits and engagement</span><span style="color:rgba(255,255,255,.2)">·</span>
+      <span class="kpi-item">Google Ads leads begin flowing</span><span style="color:rgba(255,255,255,.2)">·</span>
+      <span class="kpi-item">Organic reach growing 20–30% MoM</span>
+    </div>
+  </div>
+
+  <div class="plan-detail" id="plan-2">
+    <div class="plan-badge">Month 03 · Days 61–90</div>
+    <div class="plan-hl">Conversion and <span class="g">By Invitation Only</span></div>
+    <div class="plan-body">Turn 60 days of desire and authority into maximum brand visibility and community growth. Language shifts from aspiration to access. Limited. Curated. Exclusive. Digital Wealth becomes the only name investors recognise in the Pre-IPO space.</div>
+    <div class="p2col">
+      <div>
+        <div class="pc-lbl">Week 9–10 · Drops and Visibility (8 posts)</div>
+        <div class="post-list">
+          <div class="post-item p-reel"><span class="post-badge">Post 01</span><div class="post-text">▶ Reel: "The Pre-IPO Files" Episode 2 — A company that 3x'd before anyone noticed. IG + FB + YT.</div></div>
+          <div class="post-item p-carousel"><span class="post-badge">Post 02</span><div class="post-text">⊞ Carousel: "Exclusive Access: 3 Pre-IPO Opportunities Now Available on Digital Wealth." IG + FB.</div></div>
+          <div class="post-item p-static"><span class="post-badge">Post 03</span><div class="post-text">⊡ Static: Investor poll results from Month 1 — community data reveal. IG + FB.</div></div>
+          <div class="post-item p-motion"><span class="post-badge">Post 04</span><div class="post-text">◈ Motion Graphic: What happens after the IPO — from Pre-IPO entry to listing gains. IG + FB + YT.</div></div>
+          <div class="post-item p-carousel"><span class="post-badge">Post 05</span><div class="post-text">⊞ Carousel: Company Spotlight 04 — Exclusive Pre-IPO deal breakdown. IG + FB.</div></div>
+          <div class="post-item p-reel"><span class="post-badge">Post 06</span><div class="post-text">▶ Reel: Wealth Diaries Episode 2 — Second investor testimony. The moment they knew. IG + FB + YT.</div></div>
+          <div class="post-item p-static"><span class="post-badge">Post 07</span><div class="post-text">⊡ Static: "The smartest financial move most people are still sleeping on." CTA-led. IG + FB.</div></div>
+          <div class="post-item p-li"><span class="post-badge">LinkedIn 01</span><div class="post-text">in LinkedIn: "Digital Wealth 90-day update — building India's Pre-IPO investor community."</div></div>
+        </div>
+      </div>
+      <div>
+        <div class="pc-lbl">Week 11–12 · Close and Verify (7 posts)</div>
+        <div class="post-list">
+          <div class="post-item p-ugc"><span class="post-badge">Post 08</span><div class="post-text">◉ UGC-Style Reel: "I found Digital Wealth 3 months ago — here's what changed." IG + FB + YT.</div></div>
+          <div class="post-item p-carousel"><span class="post-badge">Post 09</span><div class="post-text">⊞ Carousel: "Your questions answered — Pre-IPO investing FAQ by Digital Wealth." IG + FB.</div></div>
+          <div class="post-item p-static"><span class="post-badge">Post 10</span><div class="post-text">⊡ Static: Final quarter IPO watch — what's listing next and what to do now. IG + FB.</div></div>
+          <div class="post-item p-reel"><span class="post-badge">Post 11</span><div class="post-text">▶ Reel: "The Pre-IPO Files" Episode 3 — The deal that almost nobody saw coming. IG + FB + YT.</div></div>
+          <div class="post-item p-carousel"><span class="post-badge">Post 12</span><div class="post-text">⊞ Carousel: "90 days with Digital Wealth — what we built, what you gained." Community recap. IG + FB.</div></div>
+          <div class="post-item p-static"><span class="post-badge">Post 13</span><div class="post-text">⊡ Static: Month 3 market recap + Digital Wealth 90-day milestone post. IG + FB.</div></div>
+          <div class="post-item p-li"><span class="post-badge">LinkedIn 02</span><div class="post-text">in LinkedIn: "Why Pre-IPO wealth creation is only just getting started in India — Digital Wealth's 90-day story."</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="kpis">
+      <span><span class="kpi-dot"></span><span class="kpi-lbl">Month 03 KPIs:&nbsp;</span></span>
+      <span class="kpi-item">2,000+ total new followers</span><span style="color:rgba(255,255,255,.2)">·</span>
+      <span class="kpi-item">1,00,000+ cumulative brand reach</span><span style="color:rgba(255,255,255,.2)">·</span>
+      <span class="kpi-item">Page 1 keyword rankings</span><span style="color:rgba(255,255,255,.2)">·</span>
+      <span class="kpi-item">Google Ads ROAS report delivered</span>
+    </div>
+  </div>
+</div>
+</div>
+
+<hr class="div">
+
+<!-- BUDGET -->
+<div class="swa" id="budget">
+<div class="section fi">
+  <span class="sec-label">Paid Media Strategy</span>
+  <h2 class="sec-h2">Post Boost <span class="bem">Budget Breakdown</span></h2>
+  <div class="sec-rule b"></div>
+  <p class="sec-body">A total monthly boost spend is deployed across Meta (Instagram + Facebook) and LinkedIn to maximise brand exposure, grow a premium engaged audience and increase follower count. Performance marketing budget and agency charges are as per requirement.</p>
+  <div class="budget-grid">
+    <div class="bc fi"><div class="btype">Meta Post Boosting</div><div class="bamt">Rs. 10,000</div><div class="bper">Per Month · Instagram + Facebook</div><div class="bdesc">Strategic boosting of top-performing posts on Instagram and Facebook to increase reach, followers and engagement. Every boosted post serves a specific brand exposure objective.</div><div class="brows"><div class="brow"><span class="brl">Reel and Video Boosts (Reach)</span><span class="brp">50%</span></div><div class="brow"><span class="brl">Carousel Boosts (Profile Visits)</span><span class="brp">30%</span></div><div class="brow"><span class="brl">Static Boosts (Followers)</span><span class="brp">20%</span></div></div><div class="bsubs"><div class="bsub"><span>● 4 to 5 Reels Boosted</span><span>Rs. 5,000</span></div><div class="bsub"><span>● 2 to 3 Carousels Boosted</span><span>Rs. 3,000</span></div><div class="bsub"><span>● 2 to 3 Static Posts Boosted</span><span>Rs. 2,000</span></div></div><div class="ebox"><div class="elbl">Expected Monthly Results</div><div class="estats"><div><div class="enum">60K–1.2L</div><div class="edesc">Additional Reach</div></div><div><div class="enum">500–1,000</div><div class="edesc">New Followers</div></div></div></div></div>
+    <div class="bc b fi"><div class="btype">LinkedIn Post Boosting</div><div class="bamt">Rs. 10,000</div><div class="bper">Per Month · LinkedIn Sponsored</div><div class="bdesc">Targeted boosting of LinkedIn posts to reach CXO, HNI Directors and corporate decision-makers. Focused on thought leadership visibility and building Digital Wealth's authority in the Pre-IPO and wealth space.</div><div class="brows"><div class="brow"><span class="brl">Thought Leadership Posts</span><span class="brp">45%</span></div><div class="brow"><span class="brl">Company Spotlight Content</span><span class="brp">35%</span></div><div class="brow"><span class="brl">Founder Profile Boosts</span><span class="brp">20%</span></div></div><div class="bsubs"><div class="bsub"><span>● 2 Thought Leadership Posts</span><span>Rs. 4,500</span></div><div class="bsub"><span>● 2 Company / Pre-IPO Posts</span><span>Rs. 3,500</span></div><div class="bsub"><span>● 1 Founder Profile Boost</span><span>Rs. 2,000</span></div></div><div class="ebox"><div class="elbl">Expected Monthly Results</div><div class="estats"><div><div class="enum">40K–80K</div><div class="edesc">Impressions</div></div><div><div class="enum">200–500</div><div class="edesc">Profile Visits</div></div></div></div></div>
+  </div>
+  <div class="btotal fi"><div><div class="btl">Total Monthly Boost Investment</div><div class="btn">Rs. 20,000 <span style="font-size:14px;color:rgba(255,255,255,.4);font-family:var(--font-b);font-weight:300">/month</span></div></div><div style="text-align:right"><div class="btl">90-Day Total Boost Investment</div><div class="btn">Rs. 60,000</div></div></div>
+  <div class="bnote fi"><div class="bnote-l">Important Note</div><div class="bnote-t">Performance marketing budget and agency charges are as per requirement and will be quoted separately based on campaign scope. Extra deliverables beyond this plan will be charged as per the Studio IQ rate card.</div></div>
+</div>
+</div>
+
+<hr class="div">
+
+<!-- DELIVERABLES -->
+<div class="sw" id="deliverables">
+<div class="section fi">
+  <span class="sec-label">Accountability</span>
+  <h2 class="sec-h2">What We <em>Deliver</em> and What You <em>Achieve</em></h2>
+  <div class="sec-rule"></div>
+  <p class="sec-body">Every item below is a commitment. Our deliverables are the inputs. Your achievements are the measurable outputs. Both sides of this relationship are explicit, trackable and non-negotiable.</p>
+  <div class="del-wrap fi" style="margin-top:28px">
+    <div class="del-col white-col">
+      <div class="del-col-h">Our Deliverables</div>
+      <div class="del-col-sub">What We Produce for You</div>
+      <ul class="del-list">
+        <li>13 premium designed posts per month on Instagram: <strong>4 Reels, 5 Statics, 4 Carousels</strong></li>
+        <li>13 premium designed posts per month on Facebook: <strong>same content, cross-published</strong></li>
+        <li>2 LinkedIn thought leadership posts per month</li>
+        <li>4 Instagram Reels cross-posted as <strong>YouTube Shorts</strong> automatically</li>
+        <li>2 Motion Graphic Videos per month (animated, fully branded)</li>
+        <li>2 Interactive UGC-style videos per month</li>
+        <li>Monthly content calendar delivered 5 days before month start</li>
+        <li>Caption copywriting for all 15 posts in Digital Wealth brand voice</li>
+        <li>Hashtag strategy tailored per post and platform</li>
+        <li>Full profile bio and setup optimisation across all platforms</li>
+        <li>Google Ads campaigns — <strong>Search + Display</strong>, live and optimised</li>
+        <li>Full on-page SEO implementation across all key service pages</li>
+        <li>Off-page SEO — backlink outreach, press release syndication</li>
+        <li>Monthly performance report with insights and recommendations</li>
+        <li><strong>Brand guidelines document for Digital Wealth visual identity</strong></li>
+        <li><strong>Customer persona, audience demographics and ad targeting setup</strong></li>
+      </ul>
+    </div>
+    <div class="del-col teal-col">
+      <div class="del-col-h">Your Achievements</div>
+      <div class="del-col-sub">What You Gain in 90 Days</div>
+      <ul class="del-list">
+        <li class="hl"><strong>Digital Wealth — established brand presence</strong> across Instagram, Facebook, LinkedIn, and YouTube from Day 1</li>
+        <li class="hl"><strong>Guaranteed increase in brand exposure</strong> with 1,00,000 to 2,00,000+ combined monthly reach across Meta and LinkedIn by Month 3</li>
+        <li class="hl"><strong>Guaranteed follower growth</strong> of 500 to 1,000 targeted new followers in Month 1, scaling to 2,000+ by Month 3</li>
+        <li class="hl"><strong>LinkedIn thought leadership authority</strong> in the India Pre-IPO and wealth investment category with growing HNI engagement</li>
+        <li class="hl"><strong>Page 1 rankings for 3–5 keywords</strong> within 90 days through on-page SEO implementation</li>
+        <li class="hl"><strong>Organic reach growing 20 to 30% month-on-month</strong> as the algorithm rewards consistent, high-engagement content</li>
+        <li class="hl"><strong>A complete brand content library</strong>: 90+ posts, templates, brand guidelines, and branded content series for ongoing use</li>
+      </ul>
+    </div>
+  </div>
+</div>
+</div>
+
+<hr class="div">
+
+<!-- CLOSING -->
+<div class="closing fi">
+  <div style="width:34px;height:3px;background:rgba(255,255,255,.18);margin:0 auto 26px;border-radius:2px"></div>
+  <div class="closing-q">In 90 days, Digital Wealth will not look like it <span class="g">just launched.</span><br>It will look like it has always existed.</div>
+  <div class="c-div"></div>
+  <div class="c-agency">Presented by <strong>Studio IQ</strong> · Your Digital Growth Partner</div>
+  <div class="c-contact" style="margin-top:12px">
+    <a href="tel:+919892282826">+91 98922 82826</a>
+    <span style="color:rgba(255,255,255,.15)">|</span>
+    <a href="mailto:info@studioiq.in">info@studioiq.in</a>
+  </div>
+  <div class="c-foot">Digital Wealth · Powered by Infibulls Solutions LLP · 90-Day Social Strategy · 2026 · Confidential</div>
+</div>
+
+<script>
+function smScroll(id){const el=document.querySelector(id);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});}
+const io=new IntersectionObserver((e)=>{e.forEach(en=>{if(en.isIntersecting){en.target.classList.add('vis');io.unobserve(en.target);}});},{threshold:0.06,rootMargin:'0px 0px -20px 0px'});
+document.querySelectorAll('.fi:not(.vis)').forEach((el,i)=>{el.style.transitionDelay=(i%5)*44+'ms';io.observe(el);});
+function switchPlan(i,el){document.querySelectorAll('.plan-tab').forEach(t=>t.classList.remove('active'));el.classList.add('active');document.querySelectorAll('.plan-detail').forEach((d,j)=>d.classList.toggle('active',j===i));}
+function switchCal(type,el){document.querySelectorAll('.cal-tab').forEach(t=>t.classList.remove('active'));el.classList.add('active');document.querySelectorAll('.cal-card').forEach(c=>{c.style.display=(type==='all'||c.dataset.type===type)?'':'none';});}
+</script>
+</body>
+</html>
